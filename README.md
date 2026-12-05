@@ -1,4 +1,4 @@
-# FDG-2026
+# FDG-2026 - II
 # 📊 Fundamentos de Gestión de Datos (FDG-2026)
 
 ![Curso](https://img.shields.io/badge/Curso-Fundamentos__de__Gesti%C3%B3n__de__Datos-blue)
